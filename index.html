@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bangladesh Railway: A Simple Guide to Train Tickets, Classes and Fares</title>
+<meta name="description" content="A simple blog-style guide to Bangladesh Railway: how e-ticket booking works, the seat classes explained, a general fare guide, common ticket problems and travel tips. Independent and unofficial.">
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17.5px; line-height: 1.8;
+  color: #333333;
+  background: #F5F7F5;
+}
+a { color: #006A4E; }
+a:hover { color: #C8102E; }
+
+/* ===== Blog header ===== */
+header.blog-header { background: #006A4E; color: #FFFFFF; }
+header.blog-header .bar {
+  max-width: 780px; margin: 0 auto; padding: 26px 20px 20px;
+}
+header.blog-header .sitename {
+  font-size: 30px; font-weight: 700; color: #FFFFFF; text-decoration: none; letter-spacing: -.01em;
+}
+header.blog-header .sitename .disc { color: #F42A41; }
+header.blog-header .tagline { font-size: 14.5px; color: #BFE3D6; font-style: italic; margin-top: 3px; }
+nav.blog-nav { background: #044F3A; }
+nav.blog-nav .links {
+  max-width: 780px; margin: 0 auto; padding: 0 20px;
+  display: flex; flex-wrap: wrap; gap: 0 22px;
+}
+nav.blog-nav a {
+  color: #D8EFE5; text-decoration: none; font-family: Arial, sans-serif;
+  font-size: 13.5px; font-weight: 700; letter-spacing: .04em;
+  padding: 10px 0; display: inline-block;
+}
+nav.blog-nav a:hover { color: #FFFFFF; text-decoration: underline; }
+
+/* ===== Post ===== */
+main { max-width: 780px; margin: 0 auto; padding: 34px 20px 10px; }
+article.post {
+  background: #FFFFFF; border: 1px solid #DFE7DF; border-radius: 4px;
+  padding: 36px 42px 20px; margin-bottom: 26px;
+}
+h1.post-title {
+  font-size: 33px; line-height: 1.3; font-weight: 700; color: #1A1A1A; margin: 0 0 10px;
+}
+.post-meta {
+  font-family: Arial, sans-serif; font-size: 13px; color: #888888;
+  border-bottom: 1px solid #EEEEEE; padding-bottom: 14px; margin-bottom: 22px;
+}
+.post-meta span { margin-right: 16px; }
+h2 {
+  font-size: 23px; font-weight: 700; color: #1A1A1A; line-height: 1.35;
+  margin: 30px 0 12px; padding-bottom: 6px; border-bottom: 2px solid #EAF3EE;
+}
+h2:first-of-type { margin-top: 6px; }
+p { margin: 0 0 16px; }
+ul, ol { margin: 0 0 16px; padding-left: 24px; }
+li { margin-bottom: 7px; }
+blockquote {
+  margin: 20px 0; padding: 14px 20px;
+  background: #F2F8F4; border-left: 4px solid #006A4E;
+  font-style: italic; color: #444444;
+}
+blockquote p { margin: 0; }
+
+/* Contents box */
+.toc {
+  background: #F5F7F5; border: 1px solid #DFE7DF; border-radius: 4px;
+  padding: 16px 22px 8px; margin: 0 0 24px;
+  font-family: Arial, sans-serif; font-size: 14.5px;
+}
+.toc .toc-title { font-weight: 700; color: #1A1A1A; margin-bottom: 8px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
+.toc ol { margin: 0 0 10px; padding-left: 20px; }
+.toc li { margin-bottom: 4px; }
+.toc a { text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+
+/* Simple table */
+table { width: 100%; border-collapse: collapse; margin: 4px 0 18px; font-size: 15.5px; }
+th, td { text-align: left; padding: 9px 12px; border: 1px solid #DFE7DF; vertical-align: top; }
+th { background: #F5F7F5; font-family: Arial, sans-serif; font-size: 13.5px; }
+td:first-child { font-weight: 700; white-space: nowrap; }
+
+/* Tags + author */
+.post-tags {
+  font-family: Arial, sans-serif; font-size: 13px; color: #888888;
+  border-top: 1px solid #EEEEEE; padding-top: 14px; margin-top: 26px;
+}
+.author-box {
+  display: flex; gap: 16px; background: #F5F7F5; border: 1px solid #DFE7DF;
+  border-radius: 4px; padding: 18px 20px 6px; margin-top: 18px;
+}
+.author-box .avatar {
+  flex: none; width: 52px; height: 52px; border-radius: 50%;
+  background: #006A4E; color: #FFFFFF;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; font-weight: 700;
+}
+.author-box .aname { font-family: Arial, sans-serif; font-weight: 700; font-size: 14.5px; color: #1A1A1A; }
+.author-box p { font-size: 14.5px; color: #555555; margin-top: 3px; }
+
+/* FAQ */
+.faqitem { margin-bottom: 16px; }
+.faqitem h3 { font-size: 17.5px; margin: 0 0 4px; color: #1A1A1A; }
+.faqitem p { font-size: 16px; color: #444444; margin: 0; }
+
+/* Footer */
+footer.blog-footer {
+  max-width: 780px; margin: 0 auto; padding: 6px 20px 40px;
+  font-family: Arial, sans-serif; font-size: 13px; color: #999999; text-align: center;
+}
+footer.blog-footer .fname { color: #666666; font-weight: 700; }
+
+@media (max-width: 700px) {
+  article.post { padding: 26px 20px 14px; }
+  h1.post-title { font-size: 27px; }
+  header.blog-header .sitename { font-size: 25px; }
+  td:first-child { white-space: normal; }
+}
+</style>
+</head>
+<body>
+
+<header class="blog-header">
+<div class="bar">
+<a class="sitename" href="#top">Bangladesh Railway Guide<span class="disc">.</span></a>
+<div class="tagline">Train tickets, classes and fares — explained in plain words.</div>
+</div>
+<nav class="blog-nav">
+<div class="links">
+<a href="#booking">E-Tickets</a>
+<a href="#how">How to Book</a>
+<a href="#classes">Seat Classes</a>
+<a href="#fares">Fares</a>
+<a href="#problems">Ticket Problems</a>
+<a href="#faq">FAQ</a>
+</div>
+</nav>
+</header>
+
+<main id="top">
+<article class="post">
+
+<h1 class="post-title">Bangladesh Railway: A Simple Guide to Train Tickets, Classes and Fares</h1>
+<div class="post-meta">
+<span>Posted in December 2026</span>
+<span>Category: Guides</span>
+<span>Reading time: about 6 minutes</span>
+</div>
+
+<p>Trains are the backbone of travel in Bangladesh. Bangladesh Railway connects cities and towns across the whole country, and millions of passengers choose it because fares are low, journeys are comfortable, and the network reaches almost everywhere. This post explains, in simple words, how the system works: how to book an e-ticket, what the seat classes mean, what a ticket roughly costs, and what to do when something goes wrong. For route-by-route timings and prices, the companion site keeps <a href="https://raliwaybangladesh.com/">Bangladesh Railway</a> train schedules and ticket prices in one place. This blog is an independent guide — it is not the official railway. Real bookings happen only on the official e-ticket platform, eticket.railway.gov.bd, or in the official Rail Sheba app.</p>
+
+<blockquote>
+<p>The one rule behind everything: book only through official channels — the e-ticket website, the Rail Sheba app, or a station counter. Never buy tickets from Facebook or WhatsApp sellers.</p>
+</blockquote>
+
+<div class="toc">
+<div class="toc-title">In this post</div>
+<ol>
+<li><a href="#booking">The online ticket system</a></li>
+<li><a href="#how">How to book, step by step</a></li>
+<li><a href="#classes">Seat classes explained</a></li>
+<li><a href="#fares">A general fare guide</a></li>
+<li><a href="#rules">Good to know before you pay</a></li>
+<li><a href="#problems">Common problems and fixes</a></li>
+<li><a href="#faq">Questions and answers</a></li>
+</ol>
+</div>
+
+<h2 id="booking">The online ticket system</h2>
+<p>Buying a train ticket in Bangladesh no longer means standing in a long queue at the station. The official e-ticketing system lets you search for trains between two stations, see which seats are available, choose a class, pay online and receive the ticket in your account. The same booking can be done on a phone with Rail Sheba, the official Bangladesh Railway app on Google Play — be careful to install only that app, because fake apps claiming to sell railway tickets do exist, and the railway is not responsible for losses caused by them. Station counters still sell tickets too, and they remain a good option outside the busy holiday seasons.</p>
+<p>The whole journey online has four simple stages: find your train, select your seats, pay securely, and save your ticket. The rest of this post walks through each part.</p>
+
+<h2 id="how">How to book, step by step</h2>
+<ol>
+<li><strong>Open the official platform.</strong> Go to the Bangladesh Railway e-ticket website or open the Rail Sheba app.</li>
+<li><strong>Sign in or create an account</strong> with your registered mobile number and the other details asked for.</li>
+<li><strong>Choose your stations.</strong> Pick the departure and destination stations carefully — big cities have more than one station with similar names.</li>
+<li><strong>Pick the date.</strong> Tickets can be bought up to 10 days before the journey. Around Eid, public holidays and weekends, book as early as you can; popular trains sell out fast.</li>
+<li><strong>Compare the trains.</strong> Check the departure and arrival times, the train type, its weekly off-day, and which classes it carries.</li>
+<li><strong>Select a class and seats</strong> — Shovon for the budget, Snigdha or AC classes for comfort, a berth for overnight travel.</li>
+<li><strong>Enter passenger details carefully.</strong> A wrong name, phone number or date can cause trouble later.</li>
+<li><strong>Pay</strong> with one of the supported methods (see below) and wait for the confirmation.</li>
+<li><strong>Save the e-ticket.</strong> Keep a screenshot or PDF, and remember it also stays in your account under Purchase History.</li>
+</ol>
+
+<h2 id="classes">Seat classes explained</h2>
+<p>Bangladesh Railway classes confuse almost everyone the first time. Here is the full list in plain words, from the most comfortable to the cheapest:</p>
+<table>
+<tr><th>Class</th><th>What it is</th></tr>
+<tr><td>AC-B (AC Berth)</td><td>Air-conditioned cabin berth — a bed for night journeys</td></tr>
+<tr><td>AC-S (AC Seat)</td><td>Air-conditioned cabin seat for daytime travel</td></tr>
+<tr><td>Snigdha</td><td>Air-conditioned chair coach with reclining seats</td></tr>
+<tr><td>F-Berth</td><td>First class non-AC cabin berth for the night</td></tr>
+<tr><td>F-Seat</td><td>First class non-AC cabin seat for the day</td></tr>
+<tr><td>F-Chair</td><td>First class non-AC chair</td></tr>
+<tr><td>S-Chair (Shovon Chair)</td><td>Non-AC padded chair with extra legroom</td></tr>
+<tr><td>Shovon</td><td>Basic non-AC bench seat — the everyday commuter class</td></tr>
+<tr><td>Shulov</td><td>Non-AC wooden bench — the cheapest way to travel</td></tr>
+</table>
+<p>A simple way to choose: for a short daytime hop, Shovon Chair is enough for most people. For a long day journey, Snigdha or AC Seat is worth the extra money. For an overnight trip, take a berth — AC Berth if the budget allows.</p>
+
+<h2 id="fares">A general fare guide</h2>
+<p>Fares depend on the distance, the train and the class, so treat the ranges below as a guide only and always confirm the final price on the official platform before paying.</p>
+<table>
+<tr><th>Class</th><th>Estimated fare (BDT)</th><th>Best for</th></tr>
+<tr><td>Shulov</td><td>20–200</td><td>The tightest budgets, short trips</td></tr>
+<tr><td>Shovon</td><td>40–500</td><td>Daily commuters</td></tr>
+<tr><td>Shovon Chair</td><td>Around 320 on some routes</td><td>Short to medium journeys</td></tr>
+<tr><td>First Class</td><td>Around 425 on some routes</td><td>Long-distance non-AC comfort</td></tr>
+<tr><td>Snigdha</td><td>450–1,200</td><td>Comfortable daytime travel</td></tr>
+<tr><td>AC Seat</td><td>600–1,800</td><td>Long daytime journeys</td></tr>
+<tr><td>AC Berth</td><td>800–2,500</td><td>Overnight journeys</td></tr>
+</table>
+<p>There are also discounts for some passengers: students with an ID card, freedom fighters, and disabled persons. Ask at the counter or check the official rules, because the discount is applied under set conditions.</p>
+
+<h2 id="rules">Good to know before you pay</h2>
+<ul>
+<li><strong>Booking window:</strong> online tickets open up to 10 days before the journey date.</li>
+<li><strong>Payment methods:</strong> mobile banking such as bKash, Nagad, Rocket, Upay and Tap, plus Mastercard, Visa and DBBL Nexus cards.</li>
+<li><strong>Failed payment?</strong> If money is deducted but no ticket is issued, the bank or mobile provider is expected to refund it within 8 business days. Keep the transaction ID and do not pay again straight away.</li>
+<li><strong>No email?</strong> Check the Spam or Junk folder first — or simply download the ticket again from Purchase History in your account.</li>
+<li><strong>Extra coaches:</strong> tickets in an extra coach can carry a surcharge — around 20% for Shovon class and 30% for Snigdha and upper classes.</li>
+<li><strong>Off-days:</strong> most intercity trains rest one day a week, and the day differs by train. Always check your train's off-day before planning around it.</li>
+</ul>
+
+<h2 id="problems">Common problems and fixes</h2>
+<table>
+<tr><th>Problem</th><th>What to do</th></tr>
+<tr><td>OTP not received</td><td>Check the mobile number, your signal and the blocked-SMS folder; wait a little and try again</td></tr>
+<tr><td>Payment deducted, no ticket</td><td>Save the transaction ID, check Purchase History, and wait for the refund (up to 8 business days)</td></tr>
+<tr><td>Ticket email missing</td><td>Look in Spam or Junk, or download the ticket from Purchase History</td></tr>
+<tr><td>Website or app not working</td><td>Use a stable connection, update the Rail Sheba app, or try another browser</td></tr>
+<tr><td>Train sold out</td><td>Search another train, class, date or departure time</td></tr>
+<tr><td>Wrong details on the ticket</td><td>Check the cancellation rules at once and contact official support if needed</td></tr>
+</table>
+<p>And one habit that prevents most trouble: reach the station 30 to 45 minutes before departure — earlier still during Eid, weekends and holidays, when platforms are crowded and queues are long.</p>
+
+<h2 id="faq">Questions and answers</h2>
+<div class="faqitem">
+<h3>How can I book Bangladesh Railway tickets online?</h3>
+<p>Through the official e-ticket platform or the Rail Sheba app: choose your route and date, pick a train and class, pay with a supported method, and save the e-ticket from your account.</p>
+</div>
+<div class="faqitem">
+<h3>Can I buy a ticket from a station counter?</h3>
+<p>Yes. Station counters are a main way to buy tickets, though availability can be tight during holidays and peak seasons.</p>
+</div>
+<div class="faqitem">
+<h3>How many days in advance can I book?</h3>
+<p>Online tickets can be purchased up to 10 days before the journey date.</p>
+</div>
+<div class="faqitem">
+<h3>Which class is best for a long journey?</h3>
+<p>For daytime, Snigdha or AC Seat gives the best comfort for the price. Overnight, choose a berth — AC Berth if you can, F-Berth if you want to spend less.</p>
+</div>
+<div class="faqitem">
+<h3>What if my payment is deducted but no ticket arrives?</h3>
+<p>Do not pay again. Save the transaction ID, check Purchase History, and the amount should be refunded by your bank or mobile provider within 8 business days.</p>
+</div>
+<div class="faqitem">
+<h3>Should I buy tickets from Facebook or WhatsApp sellers?</h3>
+<p>No. Unofficial sellers may charge extra or hand over invalid tickets. Use only the official website, the Rail Sheba app, or an authorised station counter.</p>
+</div>
+<div class="faqitem">
+<h3>Can train schedules change?</h3>
+<p>Yes — times, operating days and off-days can change. Always confirm the latest schedule from official channels before you travel.</p>
+</div>
+
+<div class="post-tags">Tags: Bangladesh Railway · e-ticket · train schedule · ticket price · Rail Sheba</div>
+
+<div class="author-box">
+<div class="avatar">B</div>
+<div>
+<div class="aname">About this guide</div>
+<p>An independent blog explaining Bangladesh Railway travel — e-tickets, seat classes, fares and everyday problems — in plain words. Not the official railway.</p>
+</div>
+</div>
+
+</article>
+</main>
+
+<footer class="blog-footer">
+<p><span class="fname">Bangladesh Railway Guide</span> — an independent blog guide. This page is not the official Bangladesh Railway; bookings are made only on the official e-ticket platform or the Rail Sheba app.</p>
+<p>© 2026 Bangladesh Railway Guide. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
